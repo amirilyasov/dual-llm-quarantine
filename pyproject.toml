@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dual-llm-quarantine"
+version = "0.1.0"
+description = "Dual-LLM prompt-injection quarantine pattern for untrusted inbound messages — TTL sender allowlist, zero-tool triage boundary, and strict deterministic ticket schema validation."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Amir Ilyasov" }]
+keywords = ["ai-security", "prompt-injection", "dual-llm", "quarantine", "llm-security", "agents", "email"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.scripts]
+dual-llm-quarantine = "dual_llm_quarantine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
